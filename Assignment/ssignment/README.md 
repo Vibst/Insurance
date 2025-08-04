@@ -1,0 +1,35 @@
+# Insurance Claim Management System
+
+## Tech Stack
+- Spring Boot 3.x
+- Spring Security with JWT & Roles
+- MySQL
+- Swagger Docs
+- File Upload
+- Logging with SLF4J
+- JUnit 5
+
+## Run Steps
+- Configure MySQL
+- Update credentials
+- Run `mvn clean install`
+- Swagger at `/swagger-ui.html`
+
+## APIs
+### Auth
+- `POST /api/auth/register`
+- `POST /api/auth/login`
+
+### PolicyHolder (ADMIN)
+- `POST /api/policyholders`
+- `GET /api/policyholders/{id}`
+
+### Policy (ADMIN, AGENT)
+- `POST /api/policies`
+- `GET /api/policies/{id}`
+
+### Claims (AGENT, ADMIN)
+- `POST /api/claims`
+- `POST /api/claims/upload`
+- `GET /api/claims/{id}`
+- `GET /api/claims/all`
